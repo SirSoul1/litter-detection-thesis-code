@@ -1,0 +1,7 @@
+*.pt
+*.zip
+data/
+runs/
+*.jpg
+*.jpeg
+.ipynb_checkpoints/
