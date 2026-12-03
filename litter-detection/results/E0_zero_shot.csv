@@ -1,0 +1,2 @@
+experiment,model,task,mAP50,mAP50-95
+E0,"yolov8m (COCO, zero-shot)",1-class,0.17505662069248765,0.13785444361043503

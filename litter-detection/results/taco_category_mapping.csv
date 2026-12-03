@@ -1,0 +1,61 @@
+taco_id,taco_category,taco_supercategory,class_7
+0,Aluminium foil,Aluminium foil,metals_and_plastic
+1,Battery,Battery,other
+2,Aluminium blister pack,Blister pack,metals_and_plastic
+3,Carded blister pack,Blister pack,metals_and_plastic
+4,Other plastic bottle,Bottle,metals_and_plastic
+5,Clear plastic bottle,Bottle,metals_and_plastic
+6,Glass bottle,Bottle,glass
+7,Plastic bottle cap,Bottle cap,metals_and_plastic
+8,Metal bottle cap,Bottle cap,metals_and_plastic
+9,Broken glass,Broken glass,glass
+10,Food Can,Can,metals_and_plastic
+11,Aerosol,Can,metals_and_plastic
+12,Drink can,Can,metals_and_plastic
+13,Toilet tube,Carton,paper
+14,Other carton,Carton,paper
+15,Egg carton,Carton,paper
+16,Drink carton,Carton,paper
+17,Corrugated carton,Carton,paper
+18,Meal carton,Carton,paper
+19,Pizza box,Carton,paper
+20,Paper cup,Cup,non_recyclable
+21,Disposable plastic cup,Cup,metals_and_plastic
+22,Foam cup,Cup,non_recyclable
+23,Glass cup,Cup,glass
+24,Other plastic cup,Cup,metals_and_plastic
+25,Food waste,Food waste,bio
+26,Glass jar,Glass jar,glass
+27,Plastic lid,Lid,metals_and_plastic
+28,Metal lid,Lid,metals_and_plastic
+29,Other plastic,Other plastic,metals_and_plastic
+30,Magazine paper,Paper,paper
+31,Tissues,Paper,bio
+32,Wrapping paper,Paper,paper
+33,Normal paper,Paper,paper
+34,Paper bag,Paper bag,paper
+35,Plastified paper bag,Paper bag,non_recyclable
+36,Plastic film,Plastic bag & wrapper,metals_and_plastic
+37,Six pack rings,Plastic bag & wrapper,metals_and_plastic
+38,Garbage bag,Plastic bag & wrapper,metals_and_plastic
+39,Other plastic wrapper,Plastic bag & wrapper,metals_and_plastic
+40,Single-use carrier bag,Plastic bag & wrapper,metals_and_plastic
+41,Polypropylene bag,Plastic bag & wrapper,metals_and_plastic
+42,Crisp packet,Plastic bag & wrapper,metals_and_plastic
+43,Spread tub,Plastic container,metals_and_plastic
+44,Tupperware,Plastic container,metals_and_plastic
+45,Disposable food container,Plastic container,metals_and_plastic
+46,Foam food container,Plastic container,non_recyclable
+47,Other plastic container,Plastic container,metals_and_plastic
+48,Plastic glooves,Plastic glooves,non_recyclable
+49,Plastic utensils,Plastic utensils,metals_and_plastic
+50,Pop tab,Pop tab,metals_and_plastic
+51,Rope & strings,Rope & strings,non_recyclable
+52,Scrap metal,Scrap metal,metals_and_plastic
+53,Shoe,Shoe,non_recyclable
+54,Squeezable tube,Squeezable tube,metals_and_plastic
+55,Plastic straw,Straw,metals_and_plastic
+56,Paper straw,Straw,paper
+57,Styrofoam piece,Styrofoam piece,non_recyclable
+58,Unlabeled litter,Unlabeled litter,unknown
+59,Cigarette,Cigarette,non_recyclable

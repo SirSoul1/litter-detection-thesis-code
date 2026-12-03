@@ -1,0 +1,10 @@
+experiment,model,task,configuration,mAP50_mean,mAP50_sd,seeds
+E1,YOLOv8m,7 classes,none,0.125,0.011,3
+E1,YOLOv8m,7 classes,geometric,0.177,0.008,3
+E1,YOLOv8m,7 classes,photometric,0.121,0.030,3
+E1,YOLOv8m,7 classes,mosaic,0.169,0.012,3
+E1,YOLOv8m,7 classes,full,0.194,0.013,3
+E2,YOLOv8m,7 classes,full,0.193,0.011,3
+E2,YOLO11m,7 classes,full,0.188,0.008,3
+E2,YOLO26m,7 classes,full,0.218,0.012,3
+E3,YOLOv8m,1 class,full,0.512,0.014,3
